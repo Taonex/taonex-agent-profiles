@@ -4,11 +4,11 @@ Zero-dependency Node.js library for managing **multiple official first-party acc
 
 面向 **OpenAI Codex CLI** 与 **Anthropic Claude Code** 的零依赖多账号物理槽位隔离、自定义中转四档模型映射、`CC Switch` 无感共存导入与 `429` 额度耗尽自动冷却切号核心库。
 
-## License / 开源与商业授权说明
+## License / 开源与商业授权说明 (`PolyForm-Small-Business-1.0.0`)
 
-Released under the **Taonex Non-Commercial & Personal Use License 1.0** (see [`LICENSE`](./LICENSE)):
-- **个人非商业自用免费**：个人开发者日常自用、个人学习与非商业学术研究免费使用。
-- **商业使用需获取授权**：任何营利性企业内部生产/研发使用、商业团队部署、或集成至付费产品 / SaaS 平台均需联系 Taonex（https://taonex.cloud）获取商业授权。
+Licensed under the standard **[PolyForm Small Business License 1.0.0](./LICENSE)** (SPDX: `PolyForm-Small-Business-1.0.0`; see also [`NOTICE`](./NOTICE)):
+- **个人、学术研究、安全审计与小微团队免费**：个人开发者、安全代码审计，以及总人数少于 100 人且上一财年营收低于 100 万美元（按通胀调整）的小型团队可免费使用与修改。
+- **中大型企业与商业转售需商业授权**：人数达 100 人或年营收达门槛以上的企业生产部署，或将其作为商业托管 / 竞品分发，请联系 Taonex（https://taonex.cloud）获取商业授权。
 
 ## Core Features / 核心特性
 

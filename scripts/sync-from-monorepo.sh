@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Sync latest source files from the taonex-cloud monorepo into this standalone repository.
+# Sync latest source files, LICENSE, and NOTICE from the taonex-cloud monorepo into this standalone repository.
 set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 MONOREPO_PKG="${1:-/Users/yuyuetao/Documents/Taonex/src/taonex-cloud/packages/agent-profiles}"
@@ -15,4 +15,5 @@ for f in "$MONOREPO_PKG"/src/*.ts; do
   cp "$f" "$REPO_ROOT/src/$(basename "$f")"
 done
 cp "$MONOREPO_PKG/LICENSE" "$REPO_ROOT/LICENSE"
+[ -f "$MONOREPO_PKG/NOTICE" ] && cp "$MONOREPO_PKG/NOTICE" "$REPO_ROOT/NOTICE"
 echo "Synced @taonex/agent-profiles sources from $MONOREPO_PKG"

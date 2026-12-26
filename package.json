@@ -2,7 +2,7 @@
   "name": "@taonex/agent-profiles",
   "version": "0.1.0",
   "description": "Zero-dependency multi-account slot isolation, custom relay profile manager, CC Switch importer, and quota-exhaustion failover for AI coding CLIs (Codex, Claude Code).",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "PolyForm-Small-Business-1.0.0",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -15,10 +15,15 @@
   "files": [
     "dist",
     "LICENSE",
+    "NOTICE",
     "README.md"
   ],
   "engines": {
     "node": ">=22.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Taonex/taonex-agent-profiles.git"
   },
   "homepage": "https://taonex.cloud",
   "scripts": {
