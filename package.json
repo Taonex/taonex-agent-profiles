@@ -1,0 +1,32 @@
+{
+  "name": "@taonex/agent-profiles",
+  "version": "0.1.0",
+  "description": "Zero-dependency multi-account slot isolation, custom relay profile manager, CC Switch importer, and quota-exhaustion failover for AI coding CLIs (Codex, Claude Code).",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "homepage": "https://taonex.cloud",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/agent-profiles.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
